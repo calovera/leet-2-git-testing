@@ -1,48 +1,47 @@
 # Privacy Policy for ExpenseFlow
 
-**Effective Date:** October 4, 2025  
-**Last Updated:** October 4, 2025
+**Last Updated:** December 25, 2026
 
-## Overview
+## Your bills
 
-ExpenseFlow ("we," "our," or "the app") is committed to protecting your privacy. This Privacy Policy explains how we handle information when you use our manual expense tracking application.
+They’re stored on your phone. There is no account, and ExpenseFlow never connects to your bank.
 
-## Information We Collect
+If you turn on iCloud backup, a copy goes to your own iCloud, where we can’t read it. Files you export go only where you choose to send them. Files you import are read on your phone.
 
-**We collect zero personal information.**
+## Usage data
 
-ExpenseFlow does not collect, transmit, or store any personal data on external servers. All expense entries, categories, and settings remain entirely on your device.
+We use Mixpanel, an analytics service, to see which features are used, so we can improve them. It gets a random ID made for this app, the screens and features you use, some settings, how many bills and categories you have, and what kind of phone system you’re on. We never ask for your name or email.
 
-## Data Storage
+When you add, change or archive a bill or a category, we learn that it happened, not what’s in it. Names, amounts, categories, payment methods, notes, receipts and the sentences you type are never sent.
 
-All data you enter into ExpenseFlow is stored locally on your device. We do not have access to this data, and it is never transmitted to our servers or any third parties.
+We don’t show ads, and we don’t sell your data.
 
-## Third-Party Services
+## Purchases
 
-ExpenseFlow does not integrate with any third-party services, analytics platforms, advertising networks, or tracking tools.
+The App Store handles payment, so we never see your card. RevenueCat tells the app whether you have Pro. It gets the same random ID and what you bought in this app.
 
-## Data Sharing
+## Receipts and typed bills
 
-We do not share, sell, rent, or disclose any user data to third parties because we do not collect or have access to any user data.
+They’re read on your phone and not sent anywhere. The monthly review is written on your phone too.
 
-## Security
+## App lock and reminders
 
-Because all data remains on your device, the security of your information depends on your device's security settings. We recommend using device passcodes, biometric authentication, and keeping your operating system up to date.
+Your PIN is kept in your phone’s secure storage. Face ID and fingerprints are handled by the phone; the app never sees them. Reminders are set on your phone, not on a server.
 
-## Children's Privacy
+## Deleting your data
 
-ExpenseFlow does not knowingly collect information from children under the age of 13. The app is designed for general audiences and does not require any personal information to function.
+Settings, then “Delete all bills”, erases every bill on your phone. Deleting the app does the same. iCloud backups stay until you remove them in your phone’s iCloud settings.
 
-## Changes to This Privacy Policy
+To have the usage data tied to your random ID deleted, email us the user ID shown in Settings.
 
-We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated "Last Updated" date. Continued use of the app after changes constitutes acceptance of the updated policy.
+## Children
 
-## Contact Us
+ExpenseFlow isn’t meant for children under 13, and we don’t knowingly collect anything from them.
 
-If you have questions or concerns about this Privacy Policy, please contact us at:
+## Changes
 
-**Email:** clovera19@gmail.com
+If this policy changes, the new version appears here with a new date.
 
----
+## Contact
 
-By using ExpenseFlow, you agree to this Privacy Policy.
+Questions? Write to clovera19@gmail.com.
