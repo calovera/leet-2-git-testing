@@ -1,6 +1,6 @@
 # Privacy Policy for ExpenseFlow
 
-**Last Updated:** December 24, 2026
+**Last Updated:** December 25, 2026
 
 ## Your bills
 
@@ -12,7 +12,7 @@ If you turn on iCloud backup, a copy goes to your own iCloud, where we can’t r
 
 We use Mixpanel, an analytics service, to see which features are used, so we can improve them. It gets a random ID made for this app, the screens and features you use, some settings, how many bills and categories you have, and what kind of phone system you’re on. We never ask for your name or email.
 
-When you add, change or archive a bill, its name, amount, category and payment method are sent too. So are the names of categories you create. Your notes, your receipts and the sentences you type are never sent.
+When you add, change or archive a bill or a category, we learn that it happened, not what’s in it. Names, amounts, categories, payment methods, notes, receipts and the sentences you type are never sent.
 
 We don’t show ads, and we don’t sell your data.
 
